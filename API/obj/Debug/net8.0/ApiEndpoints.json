@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "AquaFlow.API.SensorsController",
+    "Method": "GetAll",
+    "RelativePath": "api/sensors",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaFlow.API.SensorsController",
+    "Method": "Create",
+    "RelativePath": "api/sensors",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sensor",
+        "Type": "AquaFlow.API.SensorItem",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AquaFlow.API.SensorsController",
+    "Method": "Delete",
+    "RelativePath": "api/sensors/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
